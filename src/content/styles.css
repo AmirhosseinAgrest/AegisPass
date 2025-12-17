@@ -1,0 +1,71 @@
+.aegispass-autofill-icon {
+  all: initial;
+  position: absolute !important;
+  width: 24px !important;
+  height: 24px !important;
+  cursor: pointer !important;
+  z-index: 2147483647 !important;
+  opacity: 0.8 !important;
+  transition: opacity 0.2s, transform 0.2s !important;
+  border-radius: 4px !important;
+  pointer-events: auto !important;
+}
+
+.aegispass-autofill-icon:hover {
+  opacity: 1 !important;
+  transform: scale(1.1) !important;
+}
+
+.aegispass-autofill-popup {
+  all: initial;
+  position: absolute !important;
+  z-index: 2147483647 !important;
+  background: white !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.05) !important;
+  min-width: 280px !important;
+  max-width: 320px !important;
+  max-height: 300px !important;
+  overflow: hidden !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  animation: aegisSlideIn 0.2s ease-out !important;
+}
+
+@keyframes aegisSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.aegispass-notification {
+  all: initial;
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  z-index: 2147483647 !important;
+  background: linear-gradient(135deg, #0ea5e9, #8b5cf6) !important;
+  color: white !important;
+  padding: 12px 20px !important;
+  border-radius: 10px !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  box-shadow: 0 4px 20px rgba(14, 165, 233, 0.4) !important;
+  animation: aegisNotificationIn 0.3s ease-out !important;
+}
+
+@keyframes aegisNotificationIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

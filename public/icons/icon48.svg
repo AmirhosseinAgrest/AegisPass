@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad48" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#grad48)"/>
+  <path d="M24 10C19.5817 10 16 13.5817 16 18V22H14C12.8954 22 12 22.8954 12 24V38C12 39.1046 12.8954 40 14 40H34C35.1046 40 36 39.1046 36 38V24C36 22.8954 35.1046 22 34 22H32V18C32 13.5817 28.4183 10 24 10ZM19 18C19 15.2386 21.2386 13 24 13C26.7614 13 29 15.2386 29 18V22H19V18ZM24 28C25.6569 28 27 29.3431 27 31C27 32.6569 25.6569 34 24 34C22.3431 34 21 32.6569 21 31C21 29.3431 22.3431 28 24 28Z" fill="white"/>
+</svg>
